@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dileep Blogger Portfolio</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: sans-serif; }
+        body { background-color: #0b0c10; color: #ffffff; padding: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr); gap: 16px; }
+        .bento-card { background: #1f2833; padding: 20px; border-radius: 16px; display: flex; flex-direction: column; gap: 10px; }
+        .bento-card h2 { font-size: 1.2rem; color: #66fcf1; }
+        .bento-card p { font-size: 0.95rem; line-height: 1.4; color: #c5c6c7; }
+        .social-links a { color: #45a29e; text-decoration: none; display: inline-block; margin-right: 10px; }
+        .span-2 { grid-column: span 2; }
+        @media (max-width: 600px) { .bento-card { grid-column: auto !important; } }
+    </style>
+</head>
+<body>
+    <div class="bento-card span-2">
+        <h1>दिलीप कुमार</h1>
+        <p>Blogger | Content Creator | Founder @ VVV CAFE</p>
+    </div>
+    
+    <div class="bento-card">
+        <h2>मेरे चैनल</h2>
+        <p>YouTube पर ब्लॉगिंग, टेक अपडेट्स और लोकल ट्रैवल के लिए जुड़ें।</p>
+    </div>
+
+    <div class="bento-card">
+        <h2>VVV CAFE</h2>
+        <p>हमारे फ़ास्ट-फ़ूड आउटलेट के अपडेट, डिजिटल मेन्यू और स्पेशल ऑफर्स।</p>
+    </div>
+
+    <div class="bento-card span-2 social-links">
+        <h2>जुड़ें</h2>
+        <a href="#">Instagram @dileepblogger01</a>
+        <a href="#">YouTube @dileepblogger</a>
+        <a href="#">Email dileep@example.com</a>
+    </div>
+</body>
+</html>
